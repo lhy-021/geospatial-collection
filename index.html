@@ -19,137 +19,6 @@
   <!-- CSS  -->
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/skeleton.css">
-  <style>
-    .index-projects .row {
-      display: grid;
-      gap: 1.6rem;
-      margin-bottom: 1.6rem;
-    }
-
-    .index-projects .row::after { display: none; }
-
-    @media (min-width: 760px) {
-      .index-projects .row {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-
-    .index-projects .row > a.columns {
-      display: flex;
-      width: auto;
-      margin: 0;
-    }
-
-    .index-projects .row a .project-link {
-      display: flex;
-      flex: 1;
-      flex-direction: column;
-      min-width: 0;
-      padding: 1.6rem;
-      border: 1px solid #c8d1d6;
-      border-radius: 8px;
-      background: #fff;
-      color: #17303c;
-    }
-
-    .index-projects .row a:is(:hover, :focus-visible) .project-link {
-      border-color: #245a71;
-      background: #f4f8fa;
-      color: #17303c;
-      margin: 0;
-    }
-
-    .index-projects .project-link h3 {
-      margin-bottom: .6rem;
-      font-size: 2rem;
-      font-weight: 600;
-      letter-spacing: normal;
-    }
-
-    .index-projects .project-link p { margin-bottom: 1.2rem; }
-
-    .index-projects .row a .project-link h4 {
-      position: static;
-      visibility: visible;
-      align-self: flex-start;
-      margin: auto 0 1rem;
-      padding: .2rem .6rem;
-      border: 0;
-      border-left: 3px solid #2583b4;
-      background: #edf3f6;
-      color: #17303c;
-      font-size: 1.2rem;
-      letter-spacing: normal;
-    }
-
-    .index-projects .row a :is(.zoning-maps, .large-format, .digitizing-map) h4 {
-      border-left-color: #b84e40;
-    }
-
-    .index-projects .row a :is(.find-playgrounds, .medium-density-location, .topo-audit) h4 {
-      border-left-color: #af6019;
-    }
-
-    .index-projects .row a :is(.point-cloud, .three-d-maps) h4 {
-      border-left-color: #598129;
-    }
-
-    .index-projects .row a .project-link img {
-      position: static;
-      visibility: visible;
-      z-index: auto;
-      width: 100%;
-      aspect-ratio: 3 / 2;
-      object-fit: contain;
-      background: #edf3f6;
-      border-radius: 4px;
-    }
-
-    .resume summary {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      margin: 0 auto;
-      padding: 1.2rem 1.6rem;
-      width: fit-content;
-      cursor: pointer;
-      list-style: none;
-      background: #edf3f6;
-      color: #17303c;
-      border-radius: 6px;
-      font-weight: 600;
-    }
-
-    .resume summary::-webkit-details-marker { display: none; }
-
-    .resume summary::after {
-      content: "";
-      width: .65rem;
-      height: .65rem;
-      border: solid currentColor;
-      border-width: 0 2px 2px 0;
-      transform: rotate(45deg);
-    }
-
-    .resume[open] summary::after { transform: rotate(225deg); }
-    .resume .resume-content { margin-top: 2rem; padding: 0 7%; }
-    .resume .resume-content section::after { content: ""; display: block; clear: both; }
-
-    .resume .resume-content h3 {
-      margin-bottom: .3rem;
-      font-size: 1.8rem;
-      font-weight: 600;
-      letter-spacing: normal;
-    }
-
-    .resume .resume-content h4 {
-      margin-bottom: 1.4rem;
-      font-size: 1.3rem;
-      color: #4c5d65;
-      letter-spacing: normal;
-    }
-  </style>
 
   <!-- Google Analytics -->
   <script>
@@ -192,7 +61,7 @@
           <h3>Dallas Officer-Involved Shootings</h3>
           <p>Explore incidents across the city in an interactive dashboard.</p>
           <h4>Tableau Dashboard</h4>
-          <img src="images/dallas-shooting.png" alt="" loading="lazy">
+          <img src="images/dallas-shooting.png">
         </div>
       </a>
 
@@ -201,7 +70,7 @@
           <h3>Land Zoning Audit</h3>
           <p>Validating land zoning with GIS topology</p>          
           <h4>Spatial Analysis</h4>
-          <img src="images/topo-audit-RU5.png" alt="" loading="lazy">
+          <img src="images/topo-audit-RU5.png">
         </div>
       </a>
 
@@ -210,7 +79,7 @@
           <h3>Development Site Analysis</h3>
           <p>Identifying Potential Development Sites</p>          
           <h4>Spatial Analysis</h4>
-          <img src="images/medium-density-location-workflow.PNG" alt="" loading="lazy">
+          <img src="images/medium-density-location-workflow.PNG">
         </div>
       </a>
     </div>
@@ -221,7 +90,7 @@
           <h3>Creating Maps</h3>
           <p>Council's Planning Maps</p>
           <h4>Cartography</h4>
-          <img src="images/lzn.png" alt="" loading="lazy">
+          <img src="images/lzn.png">
         </div>
       </a>
 
@@ -230,7 +99,7 @@
           <h3>Large-Scale Maps</h3>
           <p>Exhibition Posters</p>
           <h4>Cartography</h4>
-          <img src="images/large-format-1.png" alt="" loading="lazy">
+          <img src="images/large-format-1.png">
         </div>
       </a>
 
@@ -239,7 +108,7 @@
           <h3>Cloud-Based Mapping</h3>
           <p>Explore Philadelphia Neighborhoods</p>
           <h4>Web GIS</h4>
-          <img src="images/philadelphia.png" alt="" loading="lazy">
+          <img src="images/philadelphia.png">
         </div>
       </a>
     </div>
@@ -250,7 +119,7 @@
           <h3>My Location History</h3>
           <p>Tracing My Path Through Oceania</p>
           <h4>Web GIS</h4>
-          <img src="images/location-history.png" alt="" loading="lazy">
+          <img src="images/location-history.png">
         </div>
       </a>
 
@@ -259,7 +128,7 @@
           <h3>3D Web Map</h3>
           <p>Zoning Map of Hornsby</p>
           <h4>Web GIS</h4>
-          <img src="images/3d-buildings.png" alt="" loading="lazy">
+          <img src="images/3d-buildings.png">
         </div>
       </a>
 
@@ -268,7 +137,7 @@
           <h3>Government Open Data</h3>
           <p>Mapping Traffic Light Locations in Charlotte</p>
           <h4>Web GIS</h4>
-          <img src="images/traffic-lights.png" alt="" loading="lazy">
+          <img src="images/traffic-lights.png">
         </div>
       </a>
     </div>
@@ -279,7 +148,7 @@
           <h3>Playground Site Selection</h3>
           <p>Use spatial analysis to identify suitable playground sites.</p>          
           <h4>Spatial Analysis</h4>
-          <img src="images/find-playgrounds-workflow.png" alt="" loading="lazy">
+          <img src="images/find-playgrounds-workflow.png">
         </div>
       </a>
 
@@ -288,7 +157,7 @@
           <h3>Global CO2 Emissions</h3>
           <p>Countries with the Highest CO2 Emissions</p>
           <h4>Web GIS</h4>
-          <img src="images/co2-emission.png" alt="" loading="lazy">
+          <img src="images/co2-emission.png">
         </div>
       </a>
 
@@ -297,7 +166,7 @@
           <h3>Point Cloud</h3>
           <p>3D Visualization of a Quarry</p>          
           <h4>Map Design</h4>
-          <img src="images/point-cloud.JPG" alt="" loading="lazy">
+          <img src="images/point-cloud.JPG">
         </div>
       </a>
     </div>
@@ -308,7 +177,7 @@
           <h3>Digitizing Maps</h3>
           <p>Creating Road and Cadastral Data</p>          
           <h4>Cartography</h4>
-          <img src="images/digitizing-map.PNG" alt="" loading="lazy">
+          <img src="images/digitizing-map.PNG">
         </div>
       </a>
 
@@ -317,7 +186,7 @@
           <h3>3D Maps</h3>
           <p>Visualizing Buildings in 3D</p>          
           <h4>Map Design</h4>
-          <img src="images/3d-maps.png" alt="" loading="lazy">
+          <img src="images/3d-maps.png">
         </div>
       </a>
 
@@ -326,7 +195,7 @@
           <h3>Google Analytics</h3>
           <p>Who's Visiting My Website</p>
           <h4>Web GIS</h4>
-          <img src="images/google-analytics.png" alt="" loading="lazy">
+          <img src="images/google-analytics.png">
         </div>
       </a>
     </div>
@@ -366,9 +235,12 @@
 
 
   <!-- Resume -->
-<details class="resume">
-  <summary>Experience &amp; skills</summary>
-  <div class="resume-content">
+<div class="resume">
+  <input id="toggle" type="checkbox" unchecked>
+  <label for="toggle">
+    <a><h3 class="centered">View my resume</h3></a>
+  </label>
+  <div id="expand">
     <section class="spaced">
     <div class="seven columns">
       <!-- Experience -->
@@ -455,7 +327,7 @@
 
     </section>
   </div>
-</details>
+</div>
 
   <!-- Footer -->
 <!-- <footer class="centered spaced">
