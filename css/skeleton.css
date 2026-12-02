@@ -358,6 +358,12 @@ footer .footer-contact a, footer .footer-contact span { border: none; color: #cc
 footer .footer-contact a:hover { border: none; color: #000; }
 
 .resume #expand { margin-top: 2rem; padding: 0 7%; background-color: #fff; }
+
+.resume #expand > section {
+  max-width: 76rem;
+  margin-left: auto;
+  margin-right: auto;
+}
 input { display: none; visibility: hidden; }
 label h3::after { content: "+"; }
 #expand { max-height: 0; overflow: hidden; transition: max-height 0.7s; -webkit-transition: max-height 0.7s; }
